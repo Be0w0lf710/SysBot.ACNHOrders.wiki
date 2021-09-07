@@ -7,14 +7,11 @@ Friend only Dodo code gate opening was added.
    
    "FriendDodoCodeRetrieval": false,
 
-
 Open gate for All friends(only) was added.
    
    "FriendGateOpen": false,
 
-
 Changed the $injectvillager command to $requestvillager or $rv
-
 
 Added the option to let users do layout changes
    
